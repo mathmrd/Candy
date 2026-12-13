@@ -1,0 +1,76 @@
+# depslib dependency file v1.0
+1766221835 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\main.c
+	"tableau.h"
+	"menu.h"
+	"affichage_console.h"
+	"sauvegarde.h"
+	"personnalisation.h"
+	"variable_global.h"
+
+1762636706 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\affichage_console.c
+	"affichage_console.h"
+
+1762614922 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\affichage_console.h
+	<windows.h>
+	<conio.h>
+
+1765987496 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\menu.c
+	"menu.h"
+	"affichage_console.h"
+	"personnalisation.h"
+	"variable_global.h"
+
+1762781072 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\menu.h
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+
+1766011898 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\tableau.h
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+
+1766015042 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\tableaux.c
+	"tableau.h"
+	"affichage_console.h"
+	"variable_global.h"
+
+1762621253 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\z jeux\jeux .c
+
+1764666731 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\personnalisation.h
+
+1764168062 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\perso_carac.c
+	"affichage_console.h"
+	"personnalisation.h"
+	"variable_global.h"
+
+1763549466 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\variable_global.h
+
+1764667355 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\perso_fond_cadre.c
+	"personnalisation.h"
+	"affichage_console.h"
+	"variable_global.h"
+
+1766243279 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\jeu.c
+	"jeux.h"
+	"menu.h"
+	"affichage_console.h"
+	"personnalisation.h"
+	"sauvegarde.h"
+
+1766243138 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\jeux.h
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	<windows.h>
+	<time.h>
+	<unistd.h>
+
+1765988877 c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\sauvegarde.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1766054783 source:c:\aaa ecole maryan\inge1\info\zz projet\projet 1\candy\sauvegarde.c
+	"sauvegarde.h"
+
